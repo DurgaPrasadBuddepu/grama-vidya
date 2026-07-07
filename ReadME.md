@@ -1,3 +1,10 @@
+<img width="1042" height="676" alt="image" src="https://github.com/user-attachments/assets/ce42f6a4-e08d-40c4-9c6f-c8027799e9a6" />
+
+
+
+
+
+
 # GramVaidya AI (ग्रामवैद्य AI / గ్రామవైద్య AI)
 ### India's Last-Mile Digital Health Public Infrastructure
 **Project Live Link:** https://village-doctor-aid.lovable.app
